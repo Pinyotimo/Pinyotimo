@@ -1,87 +1,73 @@
-# Hi there, I'm Stephen 👋
+# Hi, I'm Stephen Oduor 👋
 
-### 💫 About Me
-🚧 **Currently Working On:**
-- **Mavuno Green Grid:** Building robust backend modules, handling SQL schema migrations, and configuring API endpoints for database transactions.
-- **SmartAuction B2B:** A business auction platform for Davis & Shirtliff (React + TypeScript, TanStack Query, Zustand, Socket.IO).
-- **EventOS & Kiliplanner:** Building scalable event management and local planning platforms.
-- **Biashara App:** A financial ledger application for streamlined business tracking.
+**BSc Computer Science student at The Co-operative University of Kenya (2024 – 2028) and software engineer in Nairobi.**
+I'm looking for an **industrial attachment from May to September 2027** in software engineering, network engineering or cloud/DevOps.
 
-🚀 **Recent Highlights:**
-- Integrating AI into modern web apps using **local LLMs (Ollama)**, **OpenAI**, and the **Gemini API**.
-- Finalist at the **5th Annual Kilimani Urban Hackathon**.
-- Exploring DevOps and deployment by containerizing apps with **Docker & Kubernetes** and managing webhooks via **ngrok**.
-
-🤝 **Looking to Collaborate On:**
-- Full-stack web apps using React/TypeScript, Node.js/Express, Django, and PostgreSQL/Supabase.
-- Real-time features with Socket.IO and Redis.
-- AI-driven applications and LLM integrations.
-
-🌱 **Currently Learning & Looking for Help With:**
-- Scaling backend architecture, advanced database migrations, and production-grade DevOps (K8s).
-- Best practices for role-based auth and access control at scale.
-
-💬 **Ask Me About:**
-- React, TypeScript, Node.js, Python, PostgreSQL, and Tailwind CSS.
-- Linux system administration, network architecture (IPv4/IPv6, subnetting), and shell scripting.
-- AI data annotation (Roboflow, Labelbox, Label Studio, Label Prism).
-
-⚡ **Fun Fact:**
-When I'm not writing code or debugging deployments, I'm usually traveling across Kenya, swimming, or reading tech literature and biographies.
+[Portfolio](https://stephenoduor-software-developer-por.vercel.app/) · [CV](https://stephenoduor-software-developer-por.vercel.app/cv) · [LinkedIn](https://www.linkedin.com/in/stephen-oduor-8444b4456) · [Contact](https://stephenoduor-software-developer-por.vercel.app/contact)
 
 ---
 
-### 💻 Tech Stack
+### What I do
+- Build full-stack web apps with **React, TypeScript, Node.js/Express and PostgreSQL**, including **M-Pesa (Daraja)** and **Africa's Talking** integrations
+- Wire AI into products with local and hosted models (**Ollama, Gemini, OpenAI**), keeping a person in the loop to review the output
+- Ship websites for Kenyan organisations, and build at hackathons: **11 so far**, including a **runner-up** and a **finalist** finish
 
-**Frontend:**  
+### Featured work
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [**SmartAuction B2B**](https://auction.dayliff.com/) | Live B2B auction platform for Davis & Shirtliff, built at their hackathon (runner-up). I led development. | React, TypeScript, TanStack Query, Zustand, Socket.IO |
+| [**St. Francis Wiga Girls School Website**](https://www.wigagirls.sc.ke/) | Public website for a school of 380+ students in Migori County, on the school's own `.sc.ke` domain. I designed and launched it. | Astro, HTML, CSS, JavaScript |
+| [**ShopKE**](https://github.com/Pinyotimo/ShopKE-E-Commerce-SIte) | Full-stack Kenyan e-commerce: M-Pesa STK Push checkout and refunds, map-based delivery fees, staff and owner dashboards. | React, TypeScript, Express, PostgreSQL, M-Pesa Daraja |
+
+More: [KiliPlanner](https://kiliplanner1.vercel.app/) (Kilimani Urban Hackathon finalist) · [TechWatch](https://github.com/Pinyotimo/tech-radar-agent) (Python automation) · [minikv](https://github.com/Pinyotimo/minikv) (Redis-style store in C++) · [all projects](https://stephenoduor-software-developer-por.vercel.app/projects)
+
+### Experience
+- **AI Technical Writing Intern**, GAO TEK (remote), Jan – Mar 2026
+- **Freelance Web Developer**, ELDEC Limited and St. Francis Wiga Girls, 2026
+
+### Training
+- **AWS re/Start** (Ajira Digital, Cohort 16), starting January 2027
+- Cisco Networking Academy certificates: Networking Essentials, and Digital Safety & Security Awareness
+
+---
+
+### Tech stack
+
+**Languages:**
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
 ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+
+**Frontend:**
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
 ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
+![Astro](https://img.shields.io/badge/astro-%232C2052.svg?style=for-the-badge&logo=astro&logoColor=white)
 ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
 ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
 
-**Backend & APIs:**  
+**Backend & data:**
 ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
 ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-
-**Databases & Real-Time:**  
+![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
 ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white)
 ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101)
 
-**DevOps & Tools:**  
+**DevOps & tools:**
 ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
-![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white)
 
 ---
 
-### 🌐 Let's Connect
-[![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@Stephen%20Otieno%20Oduor) 
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:steveotieno2012005@gmail.com) 
+### GitHub stats
+![Stephen's GitHub stats](https://github-readme-stats.shion.dev/api?username=Pinyotimo&theme=dark&hide_border=false&include_all_commits=false&count_private=false)
+![Top languages](https://github-readme-stats.shion.dev/api/top-langs/?username=Pinyotimo&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
----
-
-### 📊 GitHub Stats
-![Stephen's GitHub Stats](https://github-readme-stats.shion.dev/api?username=Pinyotimo&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![GitHub Streak](https://streak-stats.demolab.com/?user=Pinyotimo&theme=dark&hide_border=false)<br/>
-![Top Languages](https://github-readme-stats.shion.dev/api/top-langs/?username=Pinyotimo&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-### 🏆 GitHub Trophies
-![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=Pinyotimo&theme=radical&no-frame=false&no-bg=false&margin-w=4)
-
-### 🔝 Top Contributed Repo
-![Top Contributed Repo](https://github-contributor-stats.vercel.app/api?username=Pinyotimo&limit=5&theme=dark&combine_all_yearly_contributions=true)
-
----
-[![Profile Views](https://komarev.com/ghpvc/?username=Pinyotimo&icon=0&color=0)](https://visitcount.itsvg.in)
+Away from the keyboard: travelling across Kenya, hiking and reading.
